@@ -1,0 +1,20 @@
+{
+  "name": "resume-pdf-service",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "fastify": "4.28.1",
+    "playwright": "1.49.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "tsx": "4.19.2",
+    "typescript": "5.7.2"
+  }
+}
